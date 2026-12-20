@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:atu"]={"atula":[97289],"atur":[241770,877919,256628],"atujaman":[629552],"atul":[918174],"atusi":[1432157],"atujan":[1703449],"atulah":[1861980],"atuyar":[1917299]};

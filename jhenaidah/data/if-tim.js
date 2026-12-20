@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tim"]={"timarot":[178006,1241090,213,2,10,42,274,45,2559],"timajodi":[249469],"timir":[266384,948889],"timol":[817312,621458],"timur":[890784],"timudin":[1022918],"timirendronath":[1215172]};

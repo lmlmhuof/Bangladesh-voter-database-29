@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:lur"]={"lurina":[2000617]};

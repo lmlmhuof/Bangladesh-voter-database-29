@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ndo"]={"ndol":[1318558,95870],"ndokar":[1517929,61414]};

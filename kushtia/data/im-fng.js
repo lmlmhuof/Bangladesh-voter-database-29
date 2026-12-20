@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:fng"]={"fngtejan":[1013436],"fngk":[1316522]};

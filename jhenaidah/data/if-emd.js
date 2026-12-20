@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:emd"]={"emdimokosed":[256147],"emdi":[325292,704039]};

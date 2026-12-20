@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:big"]={"bigen":[1243400]};

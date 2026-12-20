@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:dop"]={"dopal":[1033449],"dopejan":[1416017]};

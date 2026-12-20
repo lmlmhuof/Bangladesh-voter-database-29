@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:feg"]={"fega":[1547124],"fegaram":[1613043,618]};

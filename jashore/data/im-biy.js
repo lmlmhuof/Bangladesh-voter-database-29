@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:biy"]={"biya":[7597,237298,25133],"biyeda":[490165],"biyari":[656180],"biyoks":[683482],"biyar":[783961],"biyajo":[947916,390911]};

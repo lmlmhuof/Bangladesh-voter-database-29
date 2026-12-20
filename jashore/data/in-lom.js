@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:lom"]={"loman":[168860,152362],"lomat":[242148,197855],"lomiya":[598893]};

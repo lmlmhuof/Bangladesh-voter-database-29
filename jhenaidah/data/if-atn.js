@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:atn"]={"atna":[303031,1048857,200656],"atnaram":[772038,41891]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tid"]={"tidarok":[1285756]};

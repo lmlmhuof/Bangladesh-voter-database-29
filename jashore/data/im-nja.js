@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:nja"]={"njanoda":[185861],"njar":[288326],"njanga":[384528],"njalo":[544456,637665],"njat":[696510,597218,4,2,561816],"njado":[799686],"njako":[1063622,272],"njaso":[1081572,141265],"njata":[1228246],"njato":[1471656],"njasopoti":[1547662,82265],"njatongini":[1566398],"njatobala":[1961176]};

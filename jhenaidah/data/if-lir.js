@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lir"]={"lirafot":[1330073]};

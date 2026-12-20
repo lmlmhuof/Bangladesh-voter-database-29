@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:usk"]={"uskar":[1023824]};

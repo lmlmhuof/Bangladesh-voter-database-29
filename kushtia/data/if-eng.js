@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:eng"]={"engor":[55987],"engkar":[685517,183694]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:amp"]={"ampa":[1203698]};

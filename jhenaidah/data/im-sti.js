@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:sti"]={"sti":[95779,347288,83746,1695]};

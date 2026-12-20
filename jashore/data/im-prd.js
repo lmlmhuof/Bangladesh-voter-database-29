@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:prd"]={"prdini":[1213800]};

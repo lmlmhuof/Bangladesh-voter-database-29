@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ipo"]={"iposita":[84431,208480,651510,18327,41158,527385],"ipotesam":[289425],"ipofat":[741057]};

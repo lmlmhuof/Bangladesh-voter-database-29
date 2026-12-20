@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ora"]={"oratun":[182945],"ora":[512725,117616,803973],"orayason":[526806],"oraton":[889236],"orason":[918962],"oraful":[1181491]};

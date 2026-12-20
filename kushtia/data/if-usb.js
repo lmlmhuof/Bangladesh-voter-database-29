@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:usb"]={"usbad":[219069],"usbor":[659075,983694]};

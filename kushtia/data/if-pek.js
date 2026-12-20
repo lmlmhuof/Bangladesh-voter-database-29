@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pek"]={"peko":[152196,5500]};

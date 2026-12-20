@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ori"]={"oridul":[382536],"orini":[453853],"orin":[458326],"orif":[553396,958970],"orij":[769621]};

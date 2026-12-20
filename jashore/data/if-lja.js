@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lja"]={"ljakot":[446560,640896,54,271613]};

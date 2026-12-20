@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:doh"]={"doha":[271385,945694,129652,30,95054],"dohir":[278314,910]};

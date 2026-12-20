@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:asp"]={"aspafon":[788967],"aspiya":[801027,16]};

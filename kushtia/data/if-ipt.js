@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ipt"]={"iptekarul":[1022581,336,285287]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lim"]={"limon":[296983,94180],"lim":[1883193]};

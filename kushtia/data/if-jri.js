@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:jri"]={"jrinu":[281963],"jrigol":[1023886],"jrilomot":[1114476],"jridar":[1418279]};

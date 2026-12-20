@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:teg"]={"tegodo":[1789355,38238]};

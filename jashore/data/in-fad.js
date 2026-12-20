@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:fad"]={"fadiya":[525747],"fadonan":[1683317],"fad":[1788517]};

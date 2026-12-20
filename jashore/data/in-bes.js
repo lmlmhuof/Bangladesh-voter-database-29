@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:bes"]={"besuni":[38691],"besaka":[155232],"besaram":[159417,679022],"besaki":[453785],"besora":[520118],"besu":[584480,5783,796],"besa":[926845,461648],"besopoti":[1109183,754494],"bes":[1542865,209],"besuka":[1806418]};

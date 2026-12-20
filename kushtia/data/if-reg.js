@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:reg"]={"regul":[716263,2070],"regu":[970643,402685]};

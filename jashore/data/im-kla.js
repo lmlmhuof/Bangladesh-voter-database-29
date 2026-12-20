@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:kla"]={"klara":[22744,1066753,26]};

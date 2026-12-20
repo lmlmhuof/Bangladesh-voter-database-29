@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:lat"]={"latiful":[375677,1441408],"latifu":[443418,632196],"latifun":[463564],"latu":[497821],"latik":[503959],"latifa":[654514,126864],"latif":[1019128]};

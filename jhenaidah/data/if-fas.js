@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fas"]={"fased":[605376,798882],"fasem":[1297741]};

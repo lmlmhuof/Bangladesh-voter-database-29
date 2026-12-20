@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:itf"]={"itfar":[1079018]};

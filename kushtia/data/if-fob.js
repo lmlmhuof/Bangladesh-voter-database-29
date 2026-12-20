@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fob"]={"fobdir":[389925,877005],"fobad":[521484],"fobidul":[679874],"fobor":[695861],"fobas":[824794],"fobir":[868906,301292,44702],"fobed":[1686214]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ria"]={"riaser":[1144758]};

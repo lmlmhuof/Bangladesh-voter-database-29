@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pla"]={"plasid":[14040]};

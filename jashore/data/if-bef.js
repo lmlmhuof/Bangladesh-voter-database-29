@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:bef"]={"befej":[92990,183914]};

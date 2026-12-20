@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gip"]={"gipin":[805888]};

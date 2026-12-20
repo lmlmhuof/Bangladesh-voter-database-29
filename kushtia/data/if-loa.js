@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:loa"]={"loab":[676504],"loa":[1617952,38]};

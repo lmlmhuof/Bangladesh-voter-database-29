@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:dop"]={"dopi":[354614],"doptori":[1360768,42068],"dopura":[1811260]};

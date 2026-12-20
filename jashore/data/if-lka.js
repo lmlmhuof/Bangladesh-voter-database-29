@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lka"]={"lkar":[597050,37489,141224]};

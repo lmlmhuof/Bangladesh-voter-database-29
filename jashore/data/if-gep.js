@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gep"]={"gepal":[485118,464793],"gepa":[973019]};

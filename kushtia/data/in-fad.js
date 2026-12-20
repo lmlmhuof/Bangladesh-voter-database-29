@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:fad"]={"fadulah":[116752],"fadodin":[211467],"fadolil":[230006],"fad":[286751,3600,989484],"fadim":[594588],"fades":[643331,3740,4321,231,428,2037,91,77972,80,439,8734,6114],"faders":[653955],"fadar":[714631],"fadeju":[731089],"fadores":[739864],"fadin":[799279],"fadurnahar":[1062225],"fadorul":[1702214]};

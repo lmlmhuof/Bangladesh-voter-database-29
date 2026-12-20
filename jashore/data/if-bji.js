@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:bji"]={"bjit":[1032478]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:jup"]={"jupali":[12172],"jupiya":[749214,54424],"jupitar":[1024239]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:tke"]={"tkel":[1223201,321112]};

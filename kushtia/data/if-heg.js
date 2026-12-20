@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:heg"]={"hego":[1366714]};

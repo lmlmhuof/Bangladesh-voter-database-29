@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:teb"]={"tebobor":[8187],"tebor":[206267,293012,363255],"tebu":[984152],"tebul":[1224417]};

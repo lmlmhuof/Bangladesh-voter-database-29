@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:amp"]={"ampar":[731716,14,22,92]};

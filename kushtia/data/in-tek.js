@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:tek"]={"tekoka":[728103],"tekon":[744405],"tekari":[1163448],"tekogul":[1414470]};

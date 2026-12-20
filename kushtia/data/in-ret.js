@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ret"]={"retejan":[478602,40179],"rete":[1265509]};

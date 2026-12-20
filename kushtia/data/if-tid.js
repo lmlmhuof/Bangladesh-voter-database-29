@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tid"]={"tidarot":[35766,782],"tidarok":[36289],"tidul":[640093,225013,30104,262794],"tidin":[887450],"tidarut":[1412712]};

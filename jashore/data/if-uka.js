@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:uka"]={"ukatulah":[57314,223,20,4,78,1876960,1113],"ukalodi":[69325],"ukatolj":[297139],"ukar":[480591],"ukal":[770519],"ukaj":[1369304],"ukatulja":[1934607,13],"ukatula":[1934779]};

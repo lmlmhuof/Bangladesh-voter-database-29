@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:num"]={"numaji":[76395,4250,803878,7003],"numoniyara":[476054],"numangi":[532097],"numesa":[1200638,483067],"numisa":[1361492]};

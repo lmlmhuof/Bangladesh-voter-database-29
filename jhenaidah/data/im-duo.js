@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:duo"]={"duoya":[1248057]};

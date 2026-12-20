@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rig"]={"rigjan":[584236],"rigab":[630222],"rigan":[1306432,1718]};

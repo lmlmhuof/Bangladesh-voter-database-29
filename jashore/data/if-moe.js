@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:moe"]={"moenamul":[73313],"moejajul":[241148],"moebad":[302191],"moelahi":[312913],"moeyakubobor":[1028256],"moefaj":[1145102],"moerofan":[1282469],"moesarat":[1415194]};

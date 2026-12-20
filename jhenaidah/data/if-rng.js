@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rng"]={"rnglal":[96020,154973,939504],"rngsi":[192266],"rng":[420537,561131,469,329],"rngdar":[532296,88872],"rngkesosondr":[598636],"rngmiya":[982107]};

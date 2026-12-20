@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:osj"]={"osjine":[696043,2],"osjin":[1249282]};

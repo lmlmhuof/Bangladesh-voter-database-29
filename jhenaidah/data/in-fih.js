@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:fih"]={"fiha":[280258,669108],"fihir":[951034,4626]};

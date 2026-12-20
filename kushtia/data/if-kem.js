@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kem"]={"kemer":[18555,2683,2,117210,172],"kemel":[27192],"kemodi":[87365],"kemet":[324731,1036681,149526],"kemol":[344856],"kemarot":[425177],"kemobar":[776722],"kemot":[1105554,614312],"kemosot":[1214798]};

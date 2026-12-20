@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fad"]={"fadar":[461778,934095],"fadu":[481115],"fader":[1509127]};

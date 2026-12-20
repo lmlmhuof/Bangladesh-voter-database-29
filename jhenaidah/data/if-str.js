@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:str"]={"stronjon":[307038]};

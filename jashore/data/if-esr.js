@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:esr"]={"esref":[1224601],"esraf":[1225720]};

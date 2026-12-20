@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:upe"]={"upendronath":[790790,868072],"upendr":[1237175,439124],"upen":[1243962,159374]};

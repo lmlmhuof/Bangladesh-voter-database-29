@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:rar"]={"raron":[20609],"rareya":[379293,1180811,60997],"rari":[403828],"raref":[506009],"rarni":[583413],"rarif":[857655],"rarison":[953716,71618,49457,502057],"rarobin":[1260949],"rariya":[1789957]};

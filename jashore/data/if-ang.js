@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ang"]={"angul":[95086],"angur":[153431,29638,90,169,178394,123524,140632,38398,664005],"angres":[200748],"angor":[670476],"angrej":[700435],"anger":[982884],"angorerojer":[1136499],"angil":[1592641],"angom":[1809121]};

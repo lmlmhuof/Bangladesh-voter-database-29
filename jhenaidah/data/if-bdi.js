@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:bdi"]={"bdina":[950023]};

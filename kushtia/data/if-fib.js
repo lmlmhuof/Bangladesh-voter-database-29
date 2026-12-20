@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fib"]={"fibat":[715428,687437],"fibatula":[1006580],"fibdir":[1109039,74846],"fibar":[1343929]};

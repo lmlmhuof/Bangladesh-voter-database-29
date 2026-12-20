@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:afm"]={"afmakobar":[278627],"afm":[674541,38]};

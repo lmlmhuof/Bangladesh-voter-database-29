@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fim"]={"fim":[113100,966007,10,2,20],"fimodin":[819065,2,2,225370],"fimudin":[819120],"fimodi":[1011703],"fimali":[1011875]};

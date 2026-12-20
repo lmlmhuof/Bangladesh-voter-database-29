@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:hij"]={"hijorot":[76312],"hijera":[158573],"hijoni":[201390],"hijamon":[900348,90484],"hijon":[998922],"hijira":[1049365,232618,121159],"hijari":[1491705]};

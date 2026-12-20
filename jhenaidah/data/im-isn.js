@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:isn"]={"isnotara":[294154,65,1255550],"isnahar":[1038755],"isnehar":[1232645],"isno":[1339848,83,2719]};

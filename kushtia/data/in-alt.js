@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:alt"]={"altanojim":[196509],"altasorif":[1321527]};

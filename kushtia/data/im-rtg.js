@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:rtg"]={"rtg":[1279060]};

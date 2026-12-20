@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:eji"]={"ejir":[3706],"eji":[15479],"ejim":[502359,1155429],"ejiem":[750955],"ejibar":[1475488]};

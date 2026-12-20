@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ltk"]={"ltkod":[922016],"ltkor":[1091833]};

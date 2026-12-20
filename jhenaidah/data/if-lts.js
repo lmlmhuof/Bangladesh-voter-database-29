@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lts"]={"ltskar":[506887]};

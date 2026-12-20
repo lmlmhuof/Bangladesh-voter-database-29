@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:fub"]={"fubar":[746702,15096]};

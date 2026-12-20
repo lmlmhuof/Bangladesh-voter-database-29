@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:irt"]={"irtejad":[1285377,2]};

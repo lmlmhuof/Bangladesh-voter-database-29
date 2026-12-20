@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:dak"]={"dakuya":[320291],"dakila":[362095,423899,7476,52251,390445,66,48],"dakirun":[371466],"dakiron":[371615,2,74],"dakela":[719862],"daki":[923053],"dakilon":[1039201],"daksi":[1322207],"dakoi":[1411525]};

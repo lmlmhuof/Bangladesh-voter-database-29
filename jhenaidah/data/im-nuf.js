@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:nuf"]={"nufuronesa":[78612,50],"nufuronorosa":[78614],"nufurunesa":[78734],"nufiron":[241842],"nufani":[270861],"nufiya":[314668],"nufuli":[825357],"nufura":[1205029,30264,32],"nuf":[1205288],"nufora":[1235608,185624],"nufija":[1316774],"nufola":[1507624],"nufor":[1536310]};

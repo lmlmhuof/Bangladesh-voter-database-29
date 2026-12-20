@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tem"]={"temonal":[90244],"temudin":[600669],"temur":[1262443],"temel":[1362507],"temes":[1463242],"temas":[1472148]};

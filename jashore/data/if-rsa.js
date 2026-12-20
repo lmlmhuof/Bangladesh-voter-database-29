@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rsa"]={"rsamosur":[599951],"rsaheb":[1350423]};

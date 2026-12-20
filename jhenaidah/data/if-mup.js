@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:mup"]={"muptaj":[1512716],"mupajejol":[1548556]};

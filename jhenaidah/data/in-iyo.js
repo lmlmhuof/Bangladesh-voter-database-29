@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:iyo"]={"iyosomin":[78494,200353,29669,2940,226499,150969,191792,539553],"iyosin":[143086],"iyon":[246335],"iyosamin":[309299,1230552],"iyojad":[396970],"iyoyasomin":[967618],"iyomin":[1060644],"iyoron":[1157141],"iyokubar":[1186657],"iyonobi":[1230096],"iyomotara":[1344364]};

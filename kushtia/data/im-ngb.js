@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ngb"]={"ngbi":[1348768]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ipi"]={"ipin":[304209],"ipiyar":[559704,580839,177333,100,77042,108428],"ipiya":[1351065]};

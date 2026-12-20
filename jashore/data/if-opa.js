@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:opa"]={"opar":[629563,96093,223,26595],"opares":[761349,115837,72000],"opajudin":[1045900],"opal":[1172141]};

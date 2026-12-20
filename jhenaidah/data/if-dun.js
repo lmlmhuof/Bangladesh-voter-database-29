@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dun"]={"dungki":[368775,749996],"dun":[462643,3,126826],"dunu":[669563,334352,21765]};

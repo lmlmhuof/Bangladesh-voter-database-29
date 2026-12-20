@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:adb"]={"adbipujaman":[129043],"adbus":[324653,93304],"adbul":[348562],"adbitj":[1024050],"adbip":[1094222],"adb":[1480774]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ril"]={"rilayet":[537357],"ril":[631701,2758,47411,581783],"rilodin":[638993,451],"rilipod":[997656],"rilu":[1322866],"rilat":[1589929]};

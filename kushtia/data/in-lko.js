@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:lko"]={"lkor":[1478547]};

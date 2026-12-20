@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:teg"]={"tegar":[102498],"tegom":[478102],"tegor":[1437180]};

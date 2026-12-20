@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:fap"]={"fapida":[150405],"fapaton":[694583,276458]};

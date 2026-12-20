@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ito"]={"itobar":[64506,185675,901231,138483],"itomam":[322222,317226,675963],"itonath":[382355],"itofatara":[649931],"itofat":[879992],"itofar":[1076969],"itominan":[1289491]};

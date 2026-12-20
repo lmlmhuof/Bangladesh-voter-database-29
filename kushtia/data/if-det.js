@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:det"]={"detol":[357668,493,116,98018],"detul":[990544]};

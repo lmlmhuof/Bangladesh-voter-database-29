@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:aor"]={"aoriya":[327453,439805,1006145],"aoroji":[487209],"aoruji":[588142],"aora":[796779,719652],"aoron":[1783145]};

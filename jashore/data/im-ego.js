@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ego"]={"egom":[221902,620586,106874,98768],"egotin":[1533338]};

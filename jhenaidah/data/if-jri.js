@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:jri"]={"jridar":[359411,91238],"jrigol":[503288],"jribar":[904487]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:heo"]={"heot":[1216952]};

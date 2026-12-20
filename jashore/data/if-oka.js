@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:oka"]={"okatulo":[44569],"okalodin":[69352,273],"okaladi":[71191],"okatulah":[115954,1818853],"okal":[384149],"okamudin":[404297],"okaludin":[404299],"oka":[436212],"okarujaman":[538729,8,53768],"okalat":[540595],"okalot":[578956],"okatulj":[656864,17364],"okat":[1192743],"okant":[1548669],"okatulja":[1873769],"okaj":[1879065]};

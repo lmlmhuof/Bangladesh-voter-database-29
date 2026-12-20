@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:teg"]={"tegur":[178274],"tegor":[473126,563159],"tegu":[669987],"teger":[722965],"tegob":[1055149]};

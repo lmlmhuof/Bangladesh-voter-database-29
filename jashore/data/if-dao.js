@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dao"]={"daod":[48803,90208,937491,261240],"daoyan":[223087],"daodul":[550270],"daoyar":[626073],"daoyat":[913293,150]};

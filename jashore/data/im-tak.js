@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tak"]={"taku":[102561,1019426,127072],"takiya":[148564,392770,53940,104],"takiron":[202432],"takolima":[328210,4876,19223],"takorimun":[475298],"takomin":[555138],"taka":[1314266],"takorojan":[1360777],"takilon":[1798859],"takila":[1803562]};

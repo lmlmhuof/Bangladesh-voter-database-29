@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:rep"]={"repela":[60706],"repu":[590842],"repojan":[847809],"repali":[911697],"repoti":[1123125,290780,245206],"repe":[1283172],"repona":[1447093]};

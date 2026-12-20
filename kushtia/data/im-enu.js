@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:enu"]={"enuyara":[448293,328012,2055],"enura":[759256,30,30587,648251]};

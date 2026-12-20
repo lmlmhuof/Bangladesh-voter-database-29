@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:fug"]={"fugi":[53763,1208908,281907,1344,2040],"fugijan":[506269],"fugodi":[682847,405500]};

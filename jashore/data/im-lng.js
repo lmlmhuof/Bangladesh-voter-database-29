@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:lng"]={"lngo":[871626],"lngojan":[1181993,2]};

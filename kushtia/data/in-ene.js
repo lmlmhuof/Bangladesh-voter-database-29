@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ene"]={"enealimujaman":[285732],"enem":[976013],"eneske":[1143321],"eneja":[1191528]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kik"]={"kikir":[244585],"kiku":[268449],"kikor":[490658],"kikat":[560967,254734,31975],"kikabudin":[1234390]};

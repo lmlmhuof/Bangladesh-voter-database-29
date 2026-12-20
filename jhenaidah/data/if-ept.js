@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ept"]={"eptekar":[798599,85]};

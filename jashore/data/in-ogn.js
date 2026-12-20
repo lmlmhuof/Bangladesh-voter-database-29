@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ogn"]={"ognila":[443254],"ognihotri":[509640],"ogni":[530363,158271,445278],"ognisekor":[1191351]};

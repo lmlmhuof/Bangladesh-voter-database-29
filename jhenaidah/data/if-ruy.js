@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ruy"]={"ruyajes":[465192,842908,224245],"ruyajed":[494790],"ruyaj":[1009851,85484],"ruyab":[1036931],"ruyel":[1422926]};

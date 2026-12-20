@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:num"]={"numir":[165591],"numodin":[293350,1210423],"numudin":[526631],"num":[798483],"numaj":[923877,162152,138023,24132,451],"numajali":[1014231],"numohamod":[1207720],"numej":[1360705]};

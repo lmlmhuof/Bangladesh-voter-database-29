@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:aur"]={"auriya":[334612,431770,476236,126693,152081],"aurongojeb":[527413]};

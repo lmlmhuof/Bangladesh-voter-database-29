@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:mim"]={"mimodin":[143366,439371,445418],"mimbar":[290411,974444],"mimur":[440518,473152,366],"mimobar":[600362],"mim":[649345,58635],"mimotaj":[912359]};

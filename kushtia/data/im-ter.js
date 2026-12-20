@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ter"]={"terofur":[94003],"teropol":[94186],"terona":[165735],"tereja":[284247],"terth":[287250],"ter":[543062],"teramon":[599191],"terojan":[610948,125,484],"teru":[611096],"teremon":[896706,397117],"terejan":[1059723],"teroni":[1142241],"teroson":[1346161,263355,121170],"terapi":[1601891]};

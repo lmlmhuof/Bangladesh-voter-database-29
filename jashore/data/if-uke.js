@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:uke"]={"ukenodir":[497474],"uke":[1229918],"ukendr":[1287708,446765]};

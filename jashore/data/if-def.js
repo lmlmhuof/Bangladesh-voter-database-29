@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:def"]={"defatulah":[2005237]};

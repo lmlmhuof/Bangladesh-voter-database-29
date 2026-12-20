@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ear"]={"ear":[451578],"earsorokar":[518197],"earfaruki":[537095]};

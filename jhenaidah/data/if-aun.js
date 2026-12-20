@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:aun"]={"aunudin":[412903,1013885],"aunodin":[1407199],"aun":[1423901],"aunodi":[1436885,146477]};

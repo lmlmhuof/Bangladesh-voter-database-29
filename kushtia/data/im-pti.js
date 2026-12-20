@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:pti"]={"pti":[319659],"ptijan":[1406078,280008,22382]};

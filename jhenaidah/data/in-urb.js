@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:urb"]={"urbosi":[37477,539816,898743],"urbi":[282016,4745,753225],"urbana":[322142],"urba":[795672,472879],"urbita":[1344947]};

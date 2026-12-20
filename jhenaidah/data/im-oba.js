@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:oba"]={"oba":[271252,679650],"obarun":[354852],"obayoda":[419516,921087,2],"obada":[465354,10442,864811,56949],"obani":[648602],"obabi":[767204],"obarani":[950821],"oban":[1051637],"obason":[1206551],"obadah":[1392433],"obagi":[1405076]};

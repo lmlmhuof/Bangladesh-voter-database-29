@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:anp"]={"anpar":[602464]};

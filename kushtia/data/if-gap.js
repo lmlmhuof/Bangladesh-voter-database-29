@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gap"]={"gapul":[943451],"gapar":[1142136],"gapofar":[1329402,14,7]};

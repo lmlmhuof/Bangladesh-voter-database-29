@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:gri"]={"grina":[43392,431725,458707,201156],"grin":[176343,1121024],"gri":[274794,1153279],"gridhor":[392102],"gribala":[650642],"griri":[917248],"grinja":[923410],"grindronath":[1289435]};

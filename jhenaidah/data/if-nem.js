@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nem"]={"nemodin":[368906,113390,85],"nemudin":[476069],"nemej":[642147,63253,321],"nema":[1026717],"nemot":[1053132]};

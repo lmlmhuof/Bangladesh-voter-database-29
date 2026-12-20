@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:jut"]={"jutel":[524340],"jutu":[680452,126007,25503]};

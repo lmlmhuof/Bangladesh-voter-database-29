@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:kaf"]={"kafijan":[61895,1623205],"kafurunesa":[410310],"kafi":[437616,107323,7690,31701,447247,681],"kafirun":[515058],"kafiyanur":[548652],"kafiya":[554853,1403,279245],"kaful":[710857],"kafarun":[764858],"kafura":[1002353,137243,116450,2,8,3471],"kafurun":[1790773],"kafironesa":[1995510]};

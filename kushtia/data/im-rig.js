@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:rig"]={"rigaron":[19292,473617],"rig":[637167],"rigaton":[998867,2],"rigajoton":[1292577],"rigasoton":[1296614],"rigojan":[1709806]};
